@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.vclient.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "HeldItemRendererMixin",
+    "LivingEntityMixin",
+    "GameRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

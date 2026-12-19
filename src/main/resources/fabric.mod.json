@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "vclient",
+  "version": "${version}",
+  "name": "VClient",
+  "description": "Visual client: shimmering ESP, snow, viewmodel, smooth animations, ClickGUI.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.vclient.VClient"]
+  },
+  "mixins": ["vclient.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.11.0",
+    "fabric": "*",
+    "minecraft": "1.16.x"
+  }
+}
